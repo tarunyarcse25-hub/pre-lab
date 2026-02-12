@@ -1,17 +1,9 @@
 #html>
-<head>
-<title> tarunya </title>
-</head>
-<body bgcolor = "red">
-<header>
-<h1 align = "center"> Welcome </h1>
-</header>
-<p> This pargraph is about tags <br>
-<b> HTML </b> is <i> very </i> easy <br>
-<U>  Note </U> Always close  tags 
-</p>
-<footer>
-<p> Thankyou for visiting </p>
-</footer>
-</boby?
-</html> 
+<title>WDpreLab</title>
+<h1>Tarunya Rarokar</h1>
+<h2>Usn id is CS25123</h2>
+<h3>new git account</h3>
+<h6>new repo</h6>
+<h5>heading tags description</h5>
+<h4>h1-h5</h4>
+<html>
