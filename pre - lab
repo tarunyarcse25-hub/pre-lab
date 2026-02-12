@@ -1,0 +1,17 @@
+#html>
+<head>
+<title> tarunya </title>
+</head>
+<body bgcolor = "red">
+<header>
+<h1 align = "center"> Welcome </h1>
+</header>
+<p> This pargraph is about tags <br>
+<b> HTML </b> is <i> very </i> easy <br>
+<U>  Note </U> Always close  tags 
+</p>
+<footer>
+<p> Thankyou for visiting </p>
+</footer>
+</boby?
+</html> 
